@@ -216,6 +216,7 @@ A curated list of awesome [Defold](https://defold.com) extensions, tools and res
 - [SpiralKit](https://github.com/Lerg/extension-spiralkit) — Low level framework to develop on C++.
 - [Teal](https://github.com/defold/extension-teal) — An official extension to use Teal in your project.
 - [ts-defold](https://ts-defold.dev) — TypeScript toolkit for development games with Defold.
+- [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) - Protect Defold Lua modules in shipped builds (virtualization and obfuscation).
 
 ## Libraries
 
